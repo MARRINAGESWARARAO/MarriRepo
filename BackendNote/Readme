@@ -1,0 +1,63 @@
+<!-- Auth APIs
+Sign Up:
+POST http://localhost:5000/api/auth/signup
+
+{
+  "email": "user@example.com",
+  "name": "User Name",
+  "password": "yourpassword"
+}
+
+Res
+{
+  "token": "JWT_TOKEN",
+  "user": { "id": 1, "email": "user@example.com", "name": "User Name" }
+}
+
+Login:
+POST http://localhost:5000/api/auth/login
+{
+  "email": "user@example.com",
+  "password": "yourpassword"
+}
+
+Res
+{
+  "token": "JWT_TOKEN",
+  "user": { "id": 1, "email": "user@example.com", "name": "User Name" }
+}
+
+
+
+-----------------------------------------------------------------
+
+
+Note APIs (require Authorization: Bearer <token> header)
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJuYWdAZ21haWwuY29tIiwibmFtZSI6Im5hZyIsImlhdCI6MTc1NjU2MDUzMiwiZXhwIjoxNzU2NTY0MTMyfQ.lK6yhj-HYr3LoSO0-1r_SzzMOT8kQACw7vSQ_Xa0zhQ
+Get Notes:
+GET http://localhost:5000/api/notes
+
+Create Note:
+POST http://localhost:5000/api/notes
+{
+  "title": "Note Title",
+  "content": "Note content"
+}
+
+Res
+{ "message": "Note created" }
+
+Delete Note:
+DELETE http://localhost:5000/api/notes/:id
+
+Res
+{ "message": "Note deleted" }
+
+
+
+
+BalaToken
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTUsImVtYWlsIjoiYmFsYUBleGFtcGxlLmNvbSIsIm5hbWUiOiJiYWxhIiwiZG9iIjoiMjAwMC0wMS0wMSIsImlhdCI6MTc1NjY3MjM4MSwiZXhwIjoxNzU2Njc1OTgxfQ.VfrGwEdr46yb7j8SjaWl5iw0MG5wgOhC10bzNfno1V4
+
+ -->
